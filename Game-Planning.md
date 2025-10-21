@@ -16,7 +16,7 @@ They have a list of historical things (artifacts, buildings, paintings... idk hi
 
  
 ### Mini Game Plans: 
-
+*Still in progress*
 * **Canada:** they  have to shoot 3 goals into a hockey net 
 * **Egypt:** they have to read hieroglyphics to finish a phrase 
 * **India:** Drive an auto through the city of new delhi (maze) 
