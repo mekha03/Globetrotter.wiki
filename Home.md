@@ -6,3 +6,4 @@ Hate is on the rise. Children as young as 6 are behaving in a racist manner and 
 
 ## Planning Pages
 1. [Game Planning](https://github.com/mekha03/Youth-Coders-Hack-2025/wiki/Game-Planning)
+2. [Character Planning](https://github.com/mekha03/Youth-Coders-Hack-2025/wiki/Character-Planning)
