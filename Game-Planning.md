@@ -2,7 +2,7 @@
 ### Countries to include: 
 * **North America:** Canada, Mexico, Guatemala, Jamaica, Trinidad and Tobago, Costa Rica 
 * **South America:** Brazil, Suriname, Guyana, Argentina, Ecuador, Peru 
-* **Europe:** UK, France, Bulgaria, Albania, Finland, Turkey (put its real name) 
+* **Europe:** UK, France, Bulgaria, Albania, Finland, Türkiye 
 * **Asia:** India, Philippines,  China, Russia, United Arab Emirates, Maldives 
 * **Africa:** Algeria, Mauritius, Kenya, Egypt, Zimbabwe, Chad 
 * **Oceania:** Australia, New Zealand, Tuvalu, Papua New Guinea, Fiji, Samoa 
