@@ -20,7 +20,7 @@ They have a list of historical things (artifacts, buildings, paintings... idk hi
 * **Canada:** they  have to shoot 3 goals into a hockey net 
 * **Egypt:** they have to read hieroglyphics to finish a phrase 
 * **India:** Drive an auto through the city of new delhi (maze) 
-* **Peru: **find the unique llama 
+* **Peru:** find the unique llama 
 * **Brazil:** build a carnival float 
 * **Antarctica:** penguin sledding 
 * **New Zealand:** find the kiwi bird in the pile of kiwis 
