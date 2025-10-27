@@ -11,4 +11,4 @@
 * Boy from Kerala
 * Girl from Gujarat (wearing garba clothes) 
 * Boy from Punjab (sikh) 
-* Girl from north east india (more research needed) 
+* Girl from Meghalaya (Khasi traditional dress)
