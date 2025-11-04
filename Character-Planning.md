@@ -4,8 +4,8 @@
 ### Canada: 
 * Inuit Girl from Iqaluit 
 * Cree Boy from Edmonton 
-* White Girl from Saint John 
-* Asian boy from Vancouver 
+* White Girl from Saint John (Irish Ancestry)
+* Asian boy from Vancouver (Chinese Ancestry)
 
 ### India: 
 * Boy from Kerala
